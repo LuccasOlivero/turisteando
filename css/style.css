@@ -1,0 +1,44 @@
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.navbar-links a {
+  border-bottom: 2px solid transparent;
+}
+
+.navbar-links a:hover {
+  border-bottom: 2px solid white;
+}
+
+.grilla-destinos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.footer-web {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.hidden {
+  display: none;
+}
+
+.mensaje-error {
+  color: #b91c1c;
+  font-size: 0.875rem;
+}

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Turisteando | Destinos</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="bg-gray-50 text-gray-800">
+    <header class="bg-blue-800 text-white p-4">
+      <nav class="navbar max-w-6xl mx-auto">
+        <h1 class="text-2xl font-bold">Turisteando</h1>
+        <div class="navbar-links">
+          <a href="index.html">Inicio</a>
+          <a href="destinos.html" class="font-semibold">Destinos</a>
+          <a href="reserva.html">Reservar</a>
+          <a href="contacto.html">Contacto</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="max-w-6xl mx-auto p-6">
+      <section>
+        <h2 class="text-2xl font-bold mb-6">Nuestros destinos</h2>
+        <!-- Las tarjetas se generan dinámicamente con JavaScript -->
+        <div id="listaDestinos" class="grilla-destinos"></div>
+      </section>
+    </main>
+
+    <footer class="footer-web bg-blue-800 text-white p-6">
+      <p>Turisteando - Plataforma Web Turística</p>
+      <p>Trabajo Práctico - Aplicaciones Web 1</p>
+    </footer>
+
+    <script src="js/destinos-data.js"></script>
+    <script src="js/destinos.js"></script>
+  </body>
+</html>

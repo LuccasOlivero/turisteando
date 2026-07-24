@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Turisteando | Inicio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="bg-gray-50 text-gray-800">
+    <header class="bg-blue-800 text-white p-4">
+      <nav class="navbar max-w-6xl mx-auto">
+        <h1 class="text-2xl font-bold">Turisteando</h1>
+        <div class="navbar-links">
+          <a href="index.html" class="font-semibold">Inicio</a>
+          <a href="destinos.html">Destinos</a>
+          <a href="reserva.html">Reservar</a>
+          <a href="contacto.html">Contacto</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="max-w-6xl mx-auto p-6">
+      <!-- Hero con imagen de fondo -->
+      <section
+        class="relative text-white rounded-lg p-10 mb-10 text-center overflow-hidden"
+      >
+        <img
+          src="image/canal-del-beagle-ushuaia.webp"
+          alt="Canal del Beagle, Ushuaia"
+          class="absolute inset-0 w-full h-full object-cover -z-10"
+        />
+        <!-- Overlay oscuro para que el texto blanco se lea bien sobre la foto -->
+        <div class="absolute inset-0 bg-black/50 -z-10"></div>
+
+        <h2 class="text-3xl font-bold mb-3">Tu próximo viaje empieza acá</h2>
+        <p class="mb-5">
+          Descubrí destinos increíbles y armá tu paquete turístico a medida.
+        </p>
+        <a
+          href="destinos.html"
+          class="bg-white text-blue-800 font-semibold px-6 py-3 rounded hover:bg-gray-200"
+        >
+          Ver destinos
+        </a>
+      </section>
+
+      <!-- Qué ofrecemos -->
+      <section class="mb-10">
+        <h2 class="text-2xl font-bold mb-4">¿Qué ofrecemos?</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <article class="bg-white p-5 rounded-lg shadow">
+            <h3 class="font-bold text-lg mb-2">Destinos variados</h3>
+            <p class="text-gray-600">
+              Playas, montañas y ciudades, para todos los gustos.
+            </p>
+          </article>
+          <article class="bg-white p-5 rounded-lg shadow">
+            <h3 class="font-bold text-lg mb-2">Cálculo al instante</h3>
+            <p class="text-gray-600">
+              Calculá el costo de tu viaje según la cantidad de personas.
+            </p>
+          </article>
+          <article class="bg-white p-5 rounded-lg shadow">
+            <h3 class="font-bold text-lg mb-2">Reserva simulada</h3>
+            <p class="text-gray-600">
+              Completá el formulario y guardá tu reserva en el navegador.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Cómo funciona -->
+      <section class="mb-10">
+        <h2 class="text-2xl font-bold mb-4">¿Cómo funciona?</h2>
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6 text-center">
+          <article class="bg-white p-5 rounded-lg shadow">
+            <p class="text-3xl font-bold text-blue-700 mb-2">1</p>
+            <h3 class="font-semibold mb-1">Elegí un destino</h3>
+            <p class="text-gray-600 text-sm">
+              Recorré nuestro catálogo de paquetes turísticos.
+            </p>
+          </article>
+          <article class="bg-white p-5 rounded-lg shadow">
+            <p class="text-3xl font-bold text-blue-700 mb-2">2</p>
+            <h3 class="font-semibold mb-1">Cargá tus datos</h3>
+            <p class="text-gray-600 text-sm">
+              Completá el formulario de reserva con tu información.
+            </p>
+          </article>
+          <article class="bg-white p-5 rounded-lg shadow">
+            <p class="text-3xl font-bold text-blue-700 mb-2">3</p>
+            <h3 class="font-semibold mb-1">Mirá el total</h3>
+            <p class="text-gray-600 text-sm">
+              El costo se calcula al instante según la cantidad de personas.
+            </p>
+          </article>
+          <article class="bg-white p-5 rounded-lg shadow">
+            <p class="text-3xl font-bold text-blue-700 mb-2">4</p>
+            <h3 class="font-semibold mb-1">Confirmá</h3>
+            <p class="text-gray-600 text-sm">
+              Tu reserva queda guardada en el navegador.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Sobre nosotros -->
+      <section class="mb-10 bg-white rounded-lg shadow p-8">
+        <h2 class="text-2xl font-bold mb-4">Sobre Turisteando</h2>
+        <p class="text-gray-600 mb-3">
+          Somos una agencia de turismo online dedicada a conectar viajeros con
+          los mejores destinos de Argentina y el mundo. Trabajamos con paquetes
+          que incluyen alojamiento y traslados, pensados para que armar tu viaje
+          sea simple y rápido.
+        </p>
+        <p class="text-gray-600">
+          Elegí tu próximo destino, calculá el costo según la cantidad de
+          personas y simulá tu reserva en pocos minutos, sin necesidad de
+          registrarte.
+        </p>
+      </section>
+    </main>
+
+    <footer class="footer-web bg-blue-800 text-white p-6">
+      <p>Turisteando - Plataforma Web Turística</p>
+      <p>Trabajo Práctico - Aplicaciones Web 1</p>
+    </footer>
+  </body>
+</html>

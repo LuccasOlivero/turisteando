@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Turisteando | Contacto</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="bg-gray-50 text-gray-800">
+    <header class="bg-blue-800 text-white p-4">
+      <nav class="navbar max-w-6xl mx-auto">
+        <h1 class="text-2xl font-bold">Turisteando</h1>
+        <div class="navbar-links">
+          <a href="index.html">Inicio</a>
+          <a href="destinos.html">Destinos</a>
+          <a href="reserva.html">Reservar</a>
+          <a href="contacto.html" class="font-semibold">Contacto</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="max-w-3xl mx-auto p-6">
+      <section class="bg-white rounded-lg shadow p-6">
+        <h2 class="text-2xl font-bold mb-6">Contactanos</h2>
+
+        <form id="formularioContacto" class="flex flex-col gap-4">
+          <div>
+            <label for="nombreContacto" class="block font-semibold mb-1"
+              >Nombre completo</label
+            >
+            <input
+              type="text"
+              id="nombreContacto"
+              class="border rounded w-full p-2"
+              placeholder="Ej: María López"
+            />
+            <span id="errorNombreContacto" class="mensaje-error"></span>
+          </div>
+
+          <div>
+            <label for="emailContacto" class="block font-semibold mb-1"
+              >Email</label
+            >
+            <input
+              type="email"
+              id="emailContacto"
+              class="border rounded w-full p-2"
+              placeholder="Ej: maria@correo.com"
+            />
+            <span id="errorEmailContacto" class="mensaje-error"></span>
+          </div>
+
+          <div>
+            <label for="telefonoContacto" class="block font-semibold mb-1"
+              >Teléfono</label
+            >
+            <input
+              type="text"
+              id="telefonoContacto"
+              class="border rounded w-full p-2"
+              placeholder="Ej: 1122334455"
+            />
+            <span id="errorTelefonoContacto" class="mensaje-error"></span>
+          </div>
+
+          <div>
+            <label for="mensajeContacto" class="block font-semibold mb-1"
+              >Mensaje</label
+            >
+            <textarea
+              id="mensajeContacto"
+              class="border rounded w-full p-2"
+              rows="4"
+              placeholder="Escribí tu consulta..."
+            ></textarea>
+            <span id="errorMensajeContacto" class="mensaje-error"></span>
+          </div>
+
+          <button
+            type="submit"
+            class="bg-blue-700 text-white font-semibold px-6 py-3 rounded hover:bg-blue-800"
+          >
+            Enviar mensaje
+          </button>
+        </form>
+
+        <p
+          id="confirmacionContacto"
+          class="hidden mt-4 p-4 bg-green-100 text-green-800 rounded"
+        ></p>
+      </section>
+    </main>
+
+    <footer class="footer-web bg-blue-800 text-white p-6">
+      <p>Turisteando - Plataforma Web Turística</p>
+      <p>Trabajo Práctico - Aplicaciones Web 1</p>
+    </footer>
+
+    <script src="js/contacto.js"></script>
+  </body>
+</html>

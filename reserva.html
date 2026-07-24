@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Turisteando | Reservar</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="bg-gray-50 text-gray-800">
+    <header class="bg-blue-800 text-white p-4">
+      <nav class="navbar max-w-6xl mx-auto">
+        <h1 class="text-2xl font-bold">Turisteando</h1>
+        <div class="navbar-links">
+          <a href="index.html">Inicio</a>
+          <a href="destinos.html">Destinos</a>
+          <a href="reserva.html" class="font-semibold">Reservar</a>
+          <a href="contacto.html">Contacto</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="max-w-3xl mx-auto p-6">
+      <section class="bg-white rounded-lg shadow p-6">
+        <h2 class="text-2xl font-bold mb-6">Reservá tu viaje</h2>
+
+        <form id="formularioReserva" class="flex flex-col gap-4">
+          <div>
+            <label for="destino" class="block font-semibold mb-1"
+              >Destino</label
+            >
+            <select id="destino" class="border rounded w-full p-2">
+              <option value="">-- Seleccione un destino --</option>
+            </select>
+            <span id="errorDestino" class="mensaje-error"></span>
+          </div>
+
+          <div>
+            <label for="nombre" class="block font-semibold mb-1"
+              >Nombre completo</label
+            >
+            <input
+              type="text"
+              id="nombre"
+              class="border rounded w-full p-2"
+              placeholder="Ej: Juan Pérez"
+            />
+            <span id="errorNombre" class="mensaje-error"></span>
+          </div>
+
+          <div>
+            <label for="email" class="block font-semibold mb-1">Email</label>
+            <input
+              type="email"
+              id="email"
+              class="border rounded w-full p-2"
+              placeholder="Ej: juan@correo.com"
+            />
+            <span id="errorEmail" class="mensaje-error"></span>
+          </div>
+
+          <div>
+            <label for="personas" class="block font-semibold mb-1"
+              >Cantidad de personas</label
+            >
+            <input
+              type="number"
+              id="personas"
+              class="border rounded w-full p-2"
+              min="1"
+              value="1"
+            />
+            <span id="errorPersonas" class="mensaje-error"></span>
+          </div>
+
+          <div class="flex items-center gap-2">
+            <input type="checkbox" id="viajaEnGrupo" />
+            <label for="viajaEnGrupo"
+              >¿Viaja con acompañantes de un grupo organizado?</label
+            >
+          </div>
+
+          <div>
+            <label for="acompanantes" class="block font-semibold mb-1"
+              >Nombre del grupo/acompañantes</label
+            >
+            <input
+              type="text"
+              id="acompanantes"
+              class="border rounded w-full p-2"
+              disabled
+            />
+          </div>
+
+          <div class="flex items-center gap-2">
+            <input type="checkbox" id="seguro" />
+            <label for="seguro"
+              >Agregar seguro de viaje (+$8.000 por persona)</label
+            >
+          </div>
+
+          <p id="totalCalculado" class="text-xl font-bold text-green-700">
+            Total estimado: $0
+          </p>
+
+          <button
+            type="submit"
+            class="bg-blue-700 text-white font-semibold px-6 py-3 rounded hover:bg-blue-800"
+          >
+            Confirmar reserva
+          </button>
+        </form>
+
+        <p
+          id="confirmacionReserva"
+          class="hidden mt-4 p-4 bg-green-100 text-green-800 rounded"
+        ></p>
+      </section>
+    </main>
+
+    <footer class="footer-web bg-blue-800 text-white p-6">
+      <p>Turisteando - Plataforma Web Turística</p>
+      <p>Trabajo Práctico - Aplicaciones Web 1</p>
+    </footer>
+
+    <script src="js/destinos-data.js"></script>
+    <script src="js/reserva.js"></script>
+  </body>
+</html>
